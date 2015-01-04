@@ -1,7 +1,8 @@
 Welcome to the Pavlov wiki!
 
 ## What is Pavlov?
-Pavlov is a BDD testing framework for your Elixir projects. It's goal is to provide a highly readable syntax and structure for your tests. Think of it as RSpec for Elixir!
+A BDD framework for your Elixir projects. It's main goal is to provide a rich, expressive syntax for you to develop your unit tests against. Think of it as RSpec's little Elixir-loving brother.
+
 
 ## Table of Contents
 * [[Included Matchers|Included-Matchers]]
